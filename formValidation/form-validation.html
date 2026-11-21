@@ -5,58 +5,42 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Form Validation</title>
     <link rel="stylesheet" href="form-validation.css" />
-    <link rel="preconnect" href="http/fonts.googleapis.com" />
-    <link rel="preconnect" href="http/fonts.gstatic.com" crossorigin />
-    <link
-      href="http/fonts.googleapis.com/css2?family=Agrave+Prght@100..700&display=swap"
-      rel="stylesheet"
-    />
     <script src="form-validation.js"></script>
   </head>
   <body>
-    <div class="main">
       <header>
-        <center>
           <div id="head-container">
             <h1>Student Registration form</h1>
           </div>
-        </center>
       </header>
       <section>
         <form id="form">
           <div class="form-input">
-            <label for="Name" class="form-items">Name</label>
+            <label for="Name" class="form-labels">Name</label>
             <input
             type="text"
             id="Name"
-            name="name"
             placeholder="Enter your name"
-            
             /><br />
-            <!-- <hr style="width: 95%; border-top: 1px solid black" /> -->
           </div>
 
           <div class="form-input">
-            <label for="age" class="form-items">Date of Birth</label>
-
-
+            <label for="age" class="form-labels">Date of Birth</label>
             <input type="date" id="age" name="Age" /><br />
           </div>
           
           <div class="form-input">
-            <label for="gender" class="form-items">Sex</label>
+            <label for="gender" class="form-labels">Sex</label>
             <select id="gender">
               <option>-select-</option>
-              <!-- <hr style="width: 95%; border-top: 1px solid black" /> -->
               <option>Male</option>
               <option>Female</option>
               <option>Other</option></select
               ><br />
             </div>
-            <!-- <hr style="width: 95%; border-top: 1px solid black" /> -->
 
           <div class="form-input">
-            <label for="course" class="form-items">Courses</label>
+            <label for="course" class="form-labels">Courses</label>
             <select id="course">
               <option>-select-</option>
               <option>Btech</option>
@@ -64,46 +48,32 @@
               <option>BBA</option></select
               ><br />
             </div>
-            <!-- <hr style="width: 95%; border-top: 1px solid black" /> -->
-          <!-- <label for="branch">Branch</label><hr>
-        <select id="branch">
-            <option>-select-</option>
-            <option></option>
-            <option>BCA</option>
-            <option>BBA</option>
-        </select><br> -->
 
           <div class="form-input">
-            <label for="email" class="form-items">Email</label>
+            <label for="email" class="form-labels">Email</label>
             <input
             type="email"
             id="email"
             name="email"
             placeholder="Enter your email"
-            
             /><br />
-            <!-- <hr style="width: 95%; border-top: 1px solid black" /> -->
           </div>
 
           <div class="form-input">
-            <label for="password" class="form-items">Password</label>
+            <label for="password" class="form-labels">Password</label>
             <input
             type="password"
             id="Password"
             name="password"
             placeholder="Create a new password"
-            
             /><br />
           </div>
 
           <div class="form-buttons" id="buttons">
-            <button type="reset" value="clear" class="form-items">Clear</button>
-            <button type="submit" value="submit" class="form-items" onclick="validation()">
-              Register
-            </button>
+            <button type="reset" value="clear" class="buttons">Clear</button>
+            <button type="submit" value="submit" class="buttons" onclick="validation()">Register</button>
           </div>
         </form>
       </section>
-    </div>
   </body>
 </html>
