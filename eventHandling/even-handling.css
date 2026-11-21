@@ -1,0 +1,10 @@
+#body{
+    display: flex;
+    flex-direction: column;
+    width: 50vw;
+    height: 80vh;
+}
+#heading{
+    width: 80%;
+    border-radius: 10%;
+}

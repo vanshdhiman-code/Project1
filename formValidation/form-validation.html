@@ -26,43 +26,45 @@
         <form id="form">
           <div class="form-input">
             <label for="Name" class="form-items">Name</label>
-            <hr style="width: 95%; border-top: 1px solid black" />
             <input
-              type="text"
-              id="Name"
-              name="name"
-              placeholder="Enter your name"
-              required
+            type="text"
+            id="Name"
+            name="name"
+            placeholder="Enter your name"
+            
             /><br />
+            <!-- <hr style="width: 95%; border-top: 1px solid black" /> -->
           </div>
 
           <div class="form-input">
-            <label for="age" class="form-items">DOB</label>
-            <hr style="width: 95%; border-top: 1px solid black" />
-            <input type="date" id="age" name="Age" required /><br />
-          </div>
+            <label for="age" class="form-items">Date of Birth</label>
 
+
+            <input type="date" id="age" name="Age" /><br />
+          </div>
+          
           <div class="form-input">
             <label for="gender" class="form-items">Sex</label>
-            <hr style="width: 95%; border-top: 1px solid black" />
             <select id="gender">
               <option>-select-</option>
+              <!-- <hr style="width: 95%; border-top: 1px solid black" /> -->
               <option>Male</option>
               <option>Female</option>
               <option>Other</option></select
-            ><br />
-          </div>
+              ><br />
+            </div>
+            <!-- <hr style="width: 95%; border-top: 1px solid black" /> -->
 
           <div class="form-input">
             <label for="course" class="form-items">Courses</label>
-            <hr style="width: 95%; border-top: 1px solid black" />
             <select id="course">
               <option>-select-</option>
               <option>Btech</option>
               <option>BCA</option>
               <option>BBA</option></select
-            ><br />
-          </div>
+              ><br />
+            </div>
+            <!-- <hr style="width: 95%; border-top: 1px solid black" /> -->
           <!-- <label for="branch">Branch</label><hr>
         <select id="branch">
             <option>-select-</option>
@@ -73,31 +75,30 @@
 
           <div class="form-input">
             <label for="email" class="form-items">Email</label>
-            <hr style="width: 95%; border-top: 1px solid black" />
             <input
-              type="email"
-              id="email"
-              name="email"
-              placeholder="Enter your email"
-              required
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Enter your email"
+            
             /><br />
+            <!-- <hr style="width: 95%; border-top: 1px solid black" /> -->
           </div>
 
           <div class="form-input">
             <label for="password" class="form-items">Password</label>
-            <hr style="width: 95%; border-top: 1px solid black" />
             <input
-              type="password"
-              id="Password"
-              name="password"
-              placeholder="Create a new password"
-              required
+            type="password"
+            id="Password"
+            name="password"
+            placeholder="Create a new password"
+            
             /><br />
           </div>
 
           <div class="form-buttons" id="buttons">
             <button type="reset" value="clear" class="form-items">Clear</button>
-            <button type="submit" value="submit" class="form-items">
+            <button type="submit" value="submit" class="form-items" onclick="validation()">
               Register
             </button>
           </div>

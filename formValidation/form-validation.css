@@ -1,78 +1,87 @@
-*{
-    font-family: "Agrave Pro", cursive;
+@font-face {
+    font-family: "Agrave Pro";
+    src: url("Agrave_Pro/AgravePro-VariableFont_wght.ttf") format("truetype");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
 }
-body{
-    background-color: rgb(145, 145, 235);
-    display: flex;
-    justify-content: center;
-    padding: 5vh;
+* {
+  font-family: "Agrave Pro", cursive;
+  border: 2px solid black;
 }
-#head-container{
-    display: flex;
-    justify-content: center;
-    background-color: rgb(77, 77, 145);
-    color : white;
-    border-radius: 5vh;
-    margin: 2vh;
-    width: 75vh;
+body {
+  background-color: rgb(145, 145, 235);
+  display: flex;
 }
-#form{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    border: 0px solid black;
-    border-radius: 5vh;
-    padding: 20px;
-    background-color: rgb(198, 198, 248);
+.main {
+  display: flex;
+  justify-content: space-between;
+  border: 0px solid black;
+  border-radius: 10vw;
+  padding: 4%;
+  background-color: white;
 }
-.form-items{
-    font-size: 3vh;
+#head-container {
+  display: flex;
+  justify-content: center;
+  background-color: rgb(77, 77, 145);
+  color: white;
+  border-radius: 5vh;
+  margin: 2vh;
 }
-input, select{
-    height: 5vh;
-    font-size: 2vh;
-    margin: 1vw;
-    border:0px solid black;
-    border-radius: 8px;
-    width: 70vh; 
-    box-shadow: 1px 2px 3px ;
-    background-color: white;
-    transition: 0.1s;
+#form {
+  display: flex;
+  flex-direction: column;
+  border: 0px solid black;
+  border-radius: 5vh;
+  padding: 20px;
+  background-color: rgb(198, 198, 248);
+  width: auto;
 }
-#buttons{
-    width: 80%;
-    display: flex;
-    justify-content: space-between;
+.form-items {
+  font-size: 3vh;
 }
-button{
-    border: 0px solid black;
-    box-shadow: 1px 3px 5px;
-    border-radius: 20px;
-    margin: 1vw;
-    transition: 0.5s ;
-    padding: 7px;
+input,
+select {
+  height: 5vh;
+  font-size: 2vh;
+  margin: 1vw;
+  border: 0px solid black;
+  border-radius: 8px;
+  width: 40vw;
+  box-shadow: 1px 2px 3px;
+  background-color: white;
+  transition: 0.1s;
 }
-.form-input{
-    display: flex;
-    align-items: center;
-    flex-direction: column;
-    padding: 5px;
-    margin: 2px;
-    border-radius: 50px;
+#buttons {
+  width: 80%;
+  display: flex;
+  justify-content: space-between;
 }
-.main{
-    display: inline-block;
-    border: 0px solid black;
-    border-radius: 10vh;
-    padding: 4vh;
-    background-color: white;
+button {
+  border: 0px solid black;
+  box-shadow: 1px 3px 5px;
+  border-radius: 20px;
+  margin: 1vw;
+  transition: 0.5s;
+  padding: 7px;
 }
-button:hover{
-    background-color: rgb(77, 77, 145);
-    color: white;
-    box-shadow: 0px 0px 0px;
-    transform: scale(1.5);
+.form-input {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px;
+  margin: 2px;
+  border: 2px solid rgb(0, 0, 0);
 }
-input:hover , select:hover{
-    transform: scale(1.1);
+button:hover {
+  background-color: rgb(77, 77, 145);
+  color: white;
+  box-shadow: 0px 0px 0px;
+  transform: scale(1.5);
+}
+input:hover,
+select:hover {
+  transform: scale(1.1);
 }
