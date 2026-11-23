@@ -44,5 +44,28 @@ html{
     border-bottom-right-radius: 0px;
     background-color: white;
     color: blue;
-    border: none;
+    border: 2px solid transparent;
+    transition: 0.5s;
+}
+.calculatorButton{
+    font-size: 2.75vw;
+    font-weight: 1000;
+    width: auto;
+    padding: 10px 30px;
+    border-radius: 7px;
+    background-color: white;
+    color: blue;
+    border: 2px solid transparent;
+    transition: 0.5s;
+}
+.buttons:hover{
+    transform: scale(1.25);
+    background-color: blue;
+    color: white;
+}
+.calculator{
+    font-size: 8vh;
+}
+.calculatorButtonActive{
+    border: 2px solid blue;
 }
